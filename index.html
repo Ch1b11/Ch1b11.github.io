@@ -335,6 +335,24 @@
     .showcase-item.is-tablet .showcase-frame {
       aspect-ratio: 16 / 10;
     }
+    .showcase-item.is-desktop {
+      flex: 0 0 380px;
+    }
+    .featured-project .showcase-item.is-desktop {
+      flex: 0 0 420px;
+    }
+    .showcase-item.is-desktop .showcase-frame {
+      aspect-ratio: 16 / 10.5;
+    }
+    .showcase-item.is-tablet-portrait {
+      flex: 0 0 220px;
+    }
+    .featured-project .showcase-item.is-tablet-portrait {
+      flex: 0 0 220px;
+    }
+    .showcase-item.is-tablet-portrait .showcase-frame {
+      aspect-ratio: 480 / 850;
+    }
     .store-notice-badge {
       display: inline-flex;
       align-items: center;
@@ -570,6 +588,10 @@
       .featured-project .showcase-item { flex: 0 0 155px; }
       .showcase-item.is-tablet { flex: 0 0 250px; }
       .featured-project .showcase-item.is-tablet { flex: 0 0 265px; }
+      .showcase-item.is-desktop { flex: 0 0 250px; }
+      .featured-project .showcase-item.is-desktop { flex: 0 0 265px; }
+      .showcase-item.is-tablet-portrait { flex: 0 0 170px; }
+      .featured-project .showcase-item.is-tablet-portrait { flex: 0 0 180px; }
       .showcase-hint { display: none; }
       .timeline::before { left: 0.75rem; }
       .timeline-item { padding-left: 2.25rem; }
@@ -766,7 +788,7 @@
               <div class="showcase-gallery-wrap">
                 <div class="showcase-header">
                   <div class="showcase-header-left">
-                    <span class="showcase-label">App Showcase (10 Screens · Phone & Tablet)</span>
+                    <span class="showcase-label">App Showcase (12 Screens · Phone, Tablet & Desktop)</span>
                     <span class="showcase-hint">← Swipe or scroll horizontally →</span>
                   </div>
                   <div class="gallery-nav-buttons" aria-label="GraphSphere gallery controls">
@@ -787,13 +809,19 @@
                   </div>
                   <div class="showcase-item">
                     <div class="showcase-frame">
-                      <img class="showcase-img" src="./GraphSphere/dashboard_screen.png" alt="GraphSphere dashboard screen showing recent notes and notebooks" loading="lazy" decoding="async">
+                      <img class="showcase-img" src="./GraphSphere/dashboard_screen.png" alt="GraphSphere dashboard screen showing upcoming agenda and notebooks" loading="lazy" decoding="async">
                     </div>
-                    <span class="showcase-caption">Dashboard & Notebooks</span>
+                    <span class="showcase-caption">Dashboard & Agenda</span>
                   </div>
                   <div class="showcase-item">
                     <div class="showcase-frame">
-                      <img class="showcase-img" src="./GraphSphere/note_screen.png" alt="GraphSphere markdown editor with live preview split view" loading="lazy" decoding="async">
+                      <img class="showcase-img" src="./GraphSphere/recent_notes_screen.png" alt="GraphSphere recent notes directory with search and quick actions" loading="lazy" decoding="async">
+                    </div>
+                    <span class="showcase-caption">Recent Notes</span>
+                  </div>
+                  <div class="showcase-item">
+                    <div class="showcase-frame">
+                      <img class="showcase-img" src="./GraphSphere/note_screen.png" alt="GraphSphere markdown editor with live syntax preview" loading="lazy" decoding="async">
                     </div>
                     <span class="showcase-caption">Markdown Editor</span>
                   </div>
@@ -805,9 +833,9 @@
                   </div>
                   <div class="showcase-item">
                     <div class="showcase-frame">
-                      <img class="showcase-img" src="./GraphSphere/file_tree_screen.png" alt="GraphSphere drawer showing hierarchical note folder tree" loading="lazy" decoding="async">
+                      <img class="showcase-img" src="./GraphSphere/drawer_screen.png" alt="GraphSphere sidebar navigation drawer with app sections" loading="lazy" decoding="async">
                     </div>
-                    <span class="showcase-caption">Folder Tree Drawer</span>
+                    <span class="showcase-caption">Navigation Drawer</span>
                   </div>
                   <div class="showcase-item">
                     <div class="showcase-frame">
@@ -823,21 +851,27 @@
                   </div>
                   <div class="showcase-item">
                     <div class="showcase-frame">
-                      <img class="showcase-img" src="./GraphSphere/drawer_screen.png" alt="GraphSphere sidebar navigation drawer with app sections" loading="lazy" decoding="async">
+                      <img class="showcase-img" src="./GraphSphere/profile_settings_screen.png" alt="GraphSphere profile settings screen with custom theme palettes" loading="lazy" decoding="async">
                     </div>
-                    <span class="showcase-caption">Navigation Drawer</span>
+                    <span class="showcase-caption">Profile & Themes</span>
                   </div>
-                  <div class="showcase-item is-tablet">
+                  <div class="showcase-item is-tablet-portrait">
                     <div class="showcase-frame">
-                      <img class="showcase-img" src="./GraphSphere/tablet_notes_screen.png" alt="GraphSphere tablet layout showing split view markdown note editor" loading="lazy" decoding="async">
+                      <img class="showcase-img" src="./GraphSphere/tablet_filetree_screen.png" alt="GraphSphere tablet layout showing hierarchical notebook tree drawer" loading="lazy" decoding="async">
                     </div>
-                    <span class="showcase-caption">Tablet · Notes Split View</span>
+                    <span class="showcase-caption">Tablet · Folder Tree</span>
                   </div>
-                  <div class="showcase-item is-tablet">
+                  <div class="showcase-item is-desktop">
                     <div class="showcase-frame">
-                      <img class="showcase-img" src="./GraphSphere/tablet_newevent_screen.png" alt="GraphSphere tablet layout showing calendar new event modal" loading="lazy" decoding="async">
+                      <img class="showcase-img" src="./GraphSphere/desktop_notes_screen.png" alt="GraphSphere desktop layout showing split view markdown note editor" loading="lazy" decoding="async">
                     </div>
-                    <span class="showcase-caption">Tablet · Event Schedule</span>
+                    <span class="showcase-caption">Desktop · Notes Split View</span>
+                  </div>
+                  <div class="showcase-item is-desktop">
+                    <div class="showcase-frame">
+                      <img class="showcase-img" src="./GraphSphere/desktop_newevent_screen.png" alt="GraphSphere desktop layout showing calendar new event modal" loading="lazy" decoding="async">
+                    </div>
+                    <span class="showcase-caption">Desktop · Event Schedule</span>
                   </div>
                 </div>
               </div>
